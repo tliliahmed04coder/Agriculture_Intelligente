@@ -1,0 +1,6 @@
+config/passwd
+secrets.h
+sorties/
+__pycache__/
+.pytest_cache/
+.env

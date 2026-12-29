@@ -1,0 +1,29 @@
+{
+  "fruits": {
+    "olive": {
+      "vert":     [[[35, 100, 120], [70, 255, 255]]],
+      "tournant": [[[5, 120, 120], [25, 255, 255]]],
+      "mur":      [[[0, 0, 0], [179, 255, 62]]]
+    },
+    "tomate": {
+      "vert":     [[[35, 80, 80], [85, 255, 255]]],
+      "tournant": [[[8, 120, 120], [25, 255, 255]]],
+      "mur":      [[[0, 150, 80], [7, 255, 255]], [[170, 150, 80], [179, 255, 255]]]
+    }
+  },
+  "detection": {
+    "largeur_max_px": 800,
+    "aire_min_px": 30,
+    "aire_max_fraction": 0.05,
+    "circularite_min": 0.4,
+    "distance_doublon_fraction": 0.6
+  },
+  "recolte": {
+    "min_fruits": 5,
+    "ratio_mur": 0.7
+  },
+  "cloud": {
+    "hote": "mqtt.eu.thingsboard.cloud",
+    "port": 8883
+  }
+}
